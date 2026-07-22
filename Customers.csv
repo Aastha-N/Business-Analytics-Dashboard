@@ -1,0 +1,101 @@
+﻿CustomerID,CustomerName,Segment,City,State,Region
+C001,Customer 1,Home Office,Mumbai,Maharashtra,West
+C002,Customer 2,Corporate,Lucknow,Uttar Pradesh,North
+C003,Customer 3,Consumer,Lucknow,Uttar Pradesh,North
+C004,Customer 4,Home Office,Kolkata,West Bengal,East
+C005,Customer 5,Home Office,Kolkata,West Bengal,East
+C006,Customer 6,Consumer,Mumbai,Maharashtra,West
+C007,Customer 7,Corporate,Delhi,Delhi,North
+C008,Customer 8,Consumer,Bengaluru,Karnataka,South
+C009,Customer 9,Consumer,Lucknow,Uttar Pradesh,North
+C010,Customer 10,Corporate,Mumbai,Maharashtra,West
+C011,Customer 11,Consumer,Lucknow,Uttar Pradesh,North
+C012,Customer 12,Consumer,Kolkata,West Bengal,East
+C013,Customer 13,Corporate,Lucknow,Uttar Pradesh,North
+C014,Customer 14,Corporate,Delhi,Delhi,North
+C015,Customer 15,Corporate,Delhi,Delhi,North
+C016,Customer 16,Consumer,Kolkata,West Bengal,East
+C017,Customer 17,Home Office,Mumbai,Maharashtra,West
+C018,Customer 18,Home Office,Mumbai,Maharashtra,West
+C019,Customer 19,Consumer,Bengaluru,Karnataka,South
+C020,Customer 20,Corporate,Mumbai,Maharashtra,West
+C021,Customer 21,Consumer,Delhi,Delhi,North
+C022,Customer 22,Consumer,Lucknow,Uttar Pradesh,North
+C023,Customer 23,Consumer,Lucknow,Uttar Pradesh,North
+C024,Customer 24,Consumer,Lucknow,Uttar Pradesh,North
+C025,Customer 25,Consumer,Delhi,Delhi,North
+C026,Customer 26,Corporate,Bengaluru,Karnataka,South
+C027,Customer 27,Home Office,Bengaluru,Karnataka,South
+C028,Customer 28,Corporate,Delhi,Delhi,North
+C029,Customer 29,Home Office,Bengaluru,Karnataka,South
+C030,Customer 30,Corporate,Kolkata,West Bengal,East
+C031,Customer 31,Consumer,Kolkata,West Bengal,East
+C032,Customer 32,Corporate,Lucknow,Uttar Pradesh,North
+C033,Customer 33,Home Office,Mumbai,Maharashtra,West
+C034,Customer 34,Consumer,Lucknow,Uttar Pradesh,North
+C035,Customer 35,Home Office,Delhi,Delhi,North
+C036,Customer 36,Home Office,Lucknow,Uttar Pradesh,North
+C037,Customer 37,Consumer,Mumbai,Maharashtra,West
+C038,Customer 38,Corporate,Kolkata,West Bengal,East
+C039,Customer 39,Corporate,Mumbai,Maharashtra,West
+C040,Customer 40,Corporate,Bengaluru,Karnataka,South
+C041,Customer 41,Corporate,Kolkata,West Bengal,East
+C042,Customer 42,Consumer,Mumbai,Maharashtra,West
+C043,Customer 43,Corporate,Delhi,Delhi,North
+C044,Customer 44,Consumer,Mumbai,Maharashtra,West
+C045,Customer 45,Corporate,Mumbai,Maharashtra,West
+C046,Customer 46,Consumer,Mumbai,Maharashtra,West
+C047,Customer 47,Home Office,Bengaluru,Karnataka,South
+C048,Customer 48,Home Office,Bengaluru,Karnataka,South
+C049,Customer 49,Corporate,Mumbai,Maharashtra,West
+C050,Customer 50,Consumer,Mumbai,Maharashtra,West
+C051,Customer 51,Home Office,Kolkata,West Bengal,East
+C052,Customer 52,Consumer,Bengaluru,Karnataka,South
+C053,Customer 53,Corporate,Kolkata,West Bengal,East
+C054,Customer 54,Corporate,Delhi,Delhi,North
+C055,Customer 55,Consumer,Bengaluru,Karnataka,South
+C056,Customer 56,Consumer,Kolkata,West Bengal,East
+C057,Customer 57,Consumer,Bengaluru,Karnataka,South
+C058,Customer 58,Corporate,Kolkata,West Bengal,East
+C059,Customer 59,Corporate,Delhi,Delhi,North
+C060,Customer 60,Consumer,Delhi,Delhi,North
+C061,Customer 61,Home Office,Mumbai,Maharashtra,West
+C062,Customer 62,Consumer,Bengaluru,Karnataka,South
+C063,Customer 63,Consumer,Delhi,Delhi,North
+C064,Customer 64,Corporate,Bengaluru,Karnataka,South
+C065,Customer 65,Corporate,Lucknow,Uttar Pradesh,North
+C066,Customer 66,Corporate,Mumbai,Maharashtra,West
+C067,Customer 67,Home Office,Mumbai,Maharashtra,West
+C068,Customer 68,Consumer,Kolkata,West Bengal,East
+C069,Customer 69,Home Office,Delhi,Delhi,North
+C070,Customer 70,Consumer,Lucknow,Uttar Pradesh,North
+C071,Customer 71,Home Office,Bengaluru,Karnataka,South
+C072,Customer 72,Corporate,Mumbai,Maharashtra,West
+C073,Customer 73,Consumer,Mumbai,Maharashtra,West
+C074,Customer 74,Consumer,Kolkata,West Bengal,East
+C075,Customer 75,Home Office,Bengaluru,Karnataka,South
+C076,Customer 76,Consumer,Kolkata,West Bengal,East
+C077,Customer 77,Consumer,Mumbai,Maharashtra,West
+C078,Customer 78,Consumer,Bengaluru,Karnataka,South
+C079,Customer 79,Corporate,Delhi,Delhi,North
+C080,Customer 80,Home Office,Kolkata,West Bengal,East
+C081,Customer 81,Corporate,Bengaluru,Karnataka,South
+C082,Customer 82,Home Office,Delhi,Delhi,North
+C083,Customer 83,Corporate,Delhi,Delhi,North
+C084,Customer 84,Consumer,Bengaluru,Karnataka,South
+C085,Customer 85,Home Office,Lucknow,Uttar Pradesh,North
+C086,Customer 86,Corporate,Kolkata,West Bengal,East
+C087,Customer 87,Home Office,Lucknow,Uttar Pradesh,North
+C088,Customer 88,Consumer,Bengaluru,Karnataka,South
+C089,Customer 89,Home Office,Lucknow,Uttar Pradesh,North
+C090,Customer 90,Corporate,Kolkata,West Bengal,East
+C091,Customer 91,Home Office,Mumbai,Maharashtra,West
+C092,Customer 92,Corporate,Kolkata,West Bengal,East
+C093,Customer 93,Corporate,Lucknow,Uttar Pradesh,North
+C094,Customer 94,Home Office,Lucknow,Uttar Pradesh,North
+C095,Customer 95,Consumer,Mumbai,Maharashtra,West
+C096,Customer 96,Corporate,Mumbai,Maharashtra,West
+C097,Customer 97,Corporate,Delhi,Delhi,North
+C098,Customer 98,Consumer,Mumbai,Maharashtra,West
+C099,Customer 99,Consumer,Kolkata,West Bengal,East
+C100,Customer 100,Home Office,Kolkata,West Bengal,East

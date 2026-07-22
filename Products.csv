@@ -1,0 +1,51 @@
+﻿ProductID,ProductName,Category,SubCategory,CostPrice
+P001,Phone 1,Technology,Phone,23084
+P002,Phone 2,Technology,Phone,12139
+P003,Chair 3,Furniture,Chair,5616
+P004,Laptop 4,Technology,Laptop,45722
+P005,Phone 5,Technology,Phone,7788
+P006,Chair 6,Furniture,Chair,34125
+P007,Laptop 7,Technology,Laptop,42610
+P008,Laptop 8,Technology,Laptop,32330
+P009,Chair 9,Furniture,Chair,2266
+P010,Printer 10,Office Supplies,Printer,46521
+P011,Laptop 11,Technology,Laptop,14025
+P012,Phone 12,Technology,Phone,40415
+P013,Chair 13,Furniture,Chair,19188
+P014,Printer 14,Office Supplies,Printer,41005
+P015,Printer 15,Office Supplies,Printer,15949
+P016,Chair 16,Furniture,Chair,14004
+P017,Printer 17,Office Supplies,Printer,42565
+P018,Phone 18,Technology,Phone,38590
+P019,Printer 19,Office Supplies,Printer,44230
+P020,Phone 20,Technology,Phone,1595
+P021,Phone 21,Technology,Phone,4504
+P022,Printer 22,Office Supplies,Printer,20890
+P023,Printer 23,Office Supplies,Printer,35255
+P024,Printer 24,Office Supplies,Printer,21041
+P025,Chair 25,Furniture,Chair,49599
+P026,Phone 26,Technology,Phone,42296
+P027,Printer 27,Office Supplies,Printer,10734
+P028,Phone 28,Technology,Phone,15812
+P029,Chair 29,Furniture,Chair,33245
+P030,Phone 30,Technology,Phone,42413
+P031,Chair 31,Furniture,Chair,47975
+P032,Printer 32,Office Supplies,Printer,34540
+P033,Laptop 33,Technology,Laptop,15621
+P034,Chair 34,Furniture,Chair,28033
+P035,Printer 35,Office Supplies,Printer,5880
+P036,Printer 36,Office Supplies,Printer,8164
+P037,Phone 37,Technology,Phone,34922
+P038,Printer 38,Office Supplies,Printer,11613
+P039,Laptop 39,Technology,Laptop,19060
+P040,Phone 40,Technology,Phone,6609
+P041,Printer 41,Office Supplies,Printer,36110
+P042,Printer 42,Office Supplies,Printer,39629
+P043,Laptop 43,Technology,Laptop,45701
+P044,Laptop 44,Technology,Laptop,26999
+P045,Printer 45,Office Supplies,Printer,28867
+P046,Chair 46,Furniture,Chair,46348
+P047,Phone 47,Technology,Phone,9179
+P048,Laptop 48,Technology,Laptop,10468
+P049,Laptop 49,Technology,Laptop,32323
+P050,Phone 50,Technology,Phone,18426
